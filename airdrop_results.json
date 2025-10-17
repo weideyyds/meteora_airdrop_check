@@ -1,0 +1,62 @@
+[
+  {
+    "address": "DNfuF1L62WWyW3pNakVkyGGFzVVhj4Yr52jSmdTyeBHm",
+    "allocationAmount": 36023.006470299995,
+    "registered": true,
+    "raw_data": {
+      "registered": true,
+      "allocationAmount": 36023.006470299995,
+      "jupStakers": 0.0,
+      "points": {
+        "lpStimulus2024": 12695.162737,
+        "lpStimulus2025": 22142.51081,
+        "launchpoolsStimulus": 27.946719
+      },
+      "medals": {
+        "welcomeBonus": 69.42,
+        "binArrayCreators": 587.9662043,
+        "longTermLP": 500.0,
+        "dlmmBeta": 0.0,
+        "dcRoleHolders": 0.0,
+        "dbcCreators": 0.0,
+        "launchPadEcosystem": 0.0,
+        "lpArmy": 0.0,
+        "meteorites": 0.0
+      },
+      "others": {
+        "mercurial": 0.0,
+        "m3m3": 0.0
+      }
+    }
+  },
+  {
+    "address": "9X5n5i1mugTjgGPhqf1KJDt8r4kD8TF3s62ttbxKzFHa",
+    "allocationAmount": 0.0,
+    "registered": false,
+    "raw_data": {
+      "registered": false,
+      "allocationAmount": 0.0,
+      "jupStakers": 0.0,
+      "points": {
+        "lpStimulus2024": 0.0,
+        "lpStimulus2025": 0.0,
+        "launchpoolsStimulus": 0.0
+      },
+      "medals": {
+        "welcomeBonus": 0.0,
+        "binArrayCreators": 0.0,
+        "longTermLP": 0.0,
+        "dlmmBeta": 0.0,
+        "dcRoleHolders": 0.0,
+        "dbcCreators": 0.0,
+        "launchPadEcosystem": 0.0,
+        "lpArmy": 0.0,
+        "meteorites": 0.0
+      },
+      "others": {
+        "mercurial": 0.0,
+        "m3m3": 0.0
+      }
+    }
+  }
+]

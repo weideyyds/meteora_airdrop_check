@@ -1,0 +1,4 @@
+# 在此文件中添加要查询的地址，每行一个地址
+# 示例地址（请替换为实际地址）:
+DNfuF1L62WWyW3pNakVkyGGFzVVhj4Yr52jSmdTyeBHm
+9X5n5i1mugTjgGPhqf1KJDt8r4kD8TF3s62ttbxKzFHa
