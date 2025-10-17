@@ -1,6 +1,7 @@
 # meteora.ag项目的Met代币空投批量查询工具
 
 这是一个用于批量查询Met代币空投分配数据的Python工具。
+官方查询使用网站 https://met.meteora.ag/
 
 ## 功能特点
 
